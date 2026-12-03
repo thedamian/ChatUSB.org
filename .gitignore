@@ -2,9 +2,9 @@ bin/
 obj/
 *.user
 Models/
-Runtime/CUDA/
-Runtime/Vulkan/
-Runtime/CPU/
+App/Runtime/CUDA/
+App/Runtime/Vulkan/
+App/Runtime/CPU/
 *.exe
 artifacts/
-bootstrapper/build/
+App/bootstrapper/build/
