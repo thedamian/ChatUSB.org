@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0e0c">
+  <meta name="description" content="ChatUSB is a private AI assistant on a USB drive. It runs language models on your own Windows computer, so your conversations never go to a cloud service. No account, no subscription.">
+  <title>ChatUSB — Ask anything. Tell no one.</title>
+  <link rel="canonical" href="https://chatusb.org/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatusb.org/">
+  <meta property="og:title" content="ChatUSB — Ask anything. Tell no one.">
+  <meta property="og:description" content="A private AI assistant on a USB drive. It runs on your own Windows computer, so your conversations never go to a cloud service.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="ChatUSB home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7"/><path d="M9 12V7.5h10V12M7.5 12h13v5.5a4 4 0 0 1-4 4h-5a4 4 0 0 1-4-4z"/><path class="pins" d="M12 9.2v1.6M16 9.2v1.6"/></svg>
+      chatusb<span class="brand-dot">.</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#privacy">Why local</a>
+      <a href="#how">How it works</a>
+      <a href="#models">Models</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="https://buy.stripe.com/bJe6oHfaF1SBdkT49p4ow0h">Get ChatUSB <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span>Private AI on a USB drive</p>
+          <h1>Ask anything.<br>Tell <em>no one.</em></h1>
+          <p class="hero-intro">ChatUSB runs a capable AI assistant on your own Windows computer, straight from a USB drive. Your questions are answered on your machine and go nowhere else. No account. No cloud. No monthly bill.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="https://buy.stripe.com/bJe6oHfaF1SBdkT49p4ow0h">Get the drive · $80 <span aria-hidden="true">→</span></a>
+            <a class="button button-ghost" href="#privacy">See why it's private</a>
+          </div>
+          <ul class="trust-line">
+            <li>One-time purchase</li>
+            <li>Free shipping</li>
+            <li>30-day returns</li>
+          </ul>
+        </div>
+
+        <div class="stage" aria-label="Illustration of a ChatUSB conversation">
+          <div class="app-window">
+            <div class="app-bar">
+              <span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="app-title">ChatUSB · local session</span>
+              <span class="app-status"><span class="live-dot"></span>On this device</span>
+            </div>
+            <div class="chat" id="chat" aria-live="off">
+              <p class="msg user">I got my blood test results back. Help me write questions for my doctor.</p>
+              <p class="msg ai">Happy to. Start with three: What do the out-of-range values mean for me? Should any test be repeated? What should change before my next visit?</p>
+            </div>
+            <div class="meter">
+              <div class="meter-label">Sent to the cloud</div>
+              <svg class="meter-line" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="12" x2="300" y2="12"/></svg>
+              <div class="meter-value">0 <small>bytes</small></div>
+            </div>
+          </div>
+          <figure class="specimen">
+            <img src="images/SwordUsb.png" alt="The ChatUSB drive, shaped like a small bronze sword, held between two fingers for scale" width="312" height="406">
+            <figcaption><span>Fig. 01</span><span>The drive</span></figcaption>
+          </figure>
+          <p class="stage-note">Simulated conversation, for illustration</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>No account</span><span>No cloud</span><span>No subscription</span><span>No telemetry</span><span>No chat history on our servers</span><span>No ads</span>
+        <span>No account</span><span>No cloud</span><span>No subscription</span><span>No telemetry</span><span>No chat history on our servers</span><span>No ads</span>
+      </div>
+    </div>
+
+    <!-- WHY LOCAL -->
+    <section class="routes-section" id="privacy">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Why local</p>
+          <h2>Where does your<br>question <em>go?</em></h2>
+          <p class="lede">Every question you ask an online AI travels to a company's computers before you get an answer. ChatUSB takes the trip out of it. The model sits on your PC, so that is where the conversation starts and ends.</p>
+        </div>
+
+        <div class="routes">
+          <article class="route route-cloud reveal">
+            <header><span class="tag">Cloud AI</span><h3>Your question takes a trip.</h3></header>
+            <ol class="hops">
+              <li><b>You</b><span>type something personal.</span></li>
+              <li><b>The internet</b><span>carries it off your computer.</span></li>
+              <li><b>Someone else's servers</b><span>read it to write the answer.</span></li>
+              <li><b>Their records</b><span>It may be stored, reviewed, or used for training, depending on the provider's policy.</span></li>
+            </ol>
+          </article>
+
+          <article class="route route-local reveal">
+            <header><span class="tag">ChatUSB</span><h3>Your question stays home.</h3></header>
+            <ol class="hops">
+              <li><b>You</b><span>type something personal.</span></li>
+              <li><b>The model on your PC</b><span>answers it, right there.</span></li>
+            </ol>
+            <p class="route-end">That's the whole trip.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUMBERS -->
+    <section class="numbers">
+      <div class="wrap numbers-grid">
+        <div class="num reveal"><strong>0</strong><span>accounts to create</span></div>
+        <div class="num reveal"><strong>0</strong><span>chats sent to us</span></div>
+        <div class="num reveal"><strong>0</strong><span>monthly fees</span></div>
+        <div class="num num-accent reveal"><strong>1</strong><span>payment of $80, shipping included</span></div>
+      </div>
+    </section>
+
+    <!-- USE CASES -->
+    <section class="use-cases" id="uses">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">A private place to think</p>
+          <h2>For the questions<br>you'd rather <em>keep close.</em></h2>
+          <p class="lede">Some things you'd ask a friend before you'd type them into a website. Ask them here. You decide what to save, what to share and what to forget.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <div class="case-number">01 — Health</div>
+            <h3>Make sense of health information.</h3>
+            <p>Prepare questions for an appointment, decode unfamiliar terms, or talk through general health information for yourself or someone you care about.</p>
+            <small>AI can be wrong. It cannot diagnose, treat, or replace a qualified clinician. For urgent symptoms, contact emergency services.</small>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-number">02 — Money</div>
+            <h3>Work through the complicated bits.</h3>
+            <p>Get a first pass on tax concepts, draft a budget, or make a dense topic easier to understand, without your finances leaving your desk.</p>
+            <small>Verify tax and financial answers with a qualified professional before acting.</small>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-number">03 — Curiosity</div>
+            <h3>Explore difficult topics candidly.</h3>
+            <p>Ask frank questions about sensitive or controversial subjects in a private setting, with room to learn and think critically.</p>
+            <small>Use AI responsibly and follow the laws that apply to you. Model responses may be inaccurate or incomplete.</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="steps" id="how">
+      <div class="wrap steps-inner">
+        <div class="steps-heading reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Plug in.<br>Open up.<br><em>Think freely.</em></h2>
+          <p class="lede">ChatUSB runs directly from the drive on Windows. There is no conventional installer and nothing to sign up for.</p>
+        </div>
+        <ol class="step-list">
+          <li class="step reveal"><span>01</span><div><h3>Plug it into Windows</h3><p>Connect the drive to a compatible Windows computer. No account or cloud login needed.</p></div></li>
+          <li class="step reveal"><span>02</span><div><h3>Open the app</h3><p>Launch ChatUSB from the drive. No traditional installation required.</p></div></li>
+          <li class="step reveal"><span>03</span><div><h3>Choose a local model</h3><p>Pick one that suits your computer's memory and graphics. Some models may need to be downloaded before offline use.</p></div></li>
+          <li class="step reveal"><span>04</span><div><h3>Chat on your terms</h3><p>Your session stays in memory. Export only what you choose to keep.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- MODELS -->
+    <section class="models" id="models">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">A model for every computer</p>
+          <h2>Fits the machine<br>you <em>already own.</em></h2>
+          <p class="lede">Local AI comes in sizes. ChatUSB lets you choose a model that matches your computer's memory and graphics, so an older laptop and a gaming rig can both run it.</p>
+        </div>
+        <div class="tiers">
+          <div class="tier reveal">
+            <div class="tier-bar" aria-hidden="true"><i></i></div>
+            <h3>Modest laptop</h3>
+            <p>Compact models with a light footprint. Good for quick questions, rewording and everyday help.</p>
+          </div>
+          <div class="tier reveal">
+            <div class="tier-bar" aria-hidden="true"><i></i><i></i></div>
+            <h3>Everyday PC</h3>
+            <p>Mid-size models with more depth, for longer conversations and harder questions.</p>
+          </div>
+          <div class="tier reveal">
+            <div class="tier-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>PC with a graphics card</h3>
+            <p>Larger models and faster answers. ChatUSB puts a compatible NVIDIA GPU to work when it finds one.</p>
+          </div>
+        </div>
+        <p class="tier-note reveal">Model options and speed depend on your computer's available RAM, GPU and storage. Each model has its own license and limitations; review them before use.</p>
+      </div>
+    </section>
+
+    <!-- BUY -->
+    <section class="buy-section" id="buy">
+      <div class="wrap buy-inner">
+        <div class="buy-copy reveal">
+          <p class="eyebrow">One drive. Yours for good.</p>
+          <h2>Bring your AI<br><em>back to you.</em></h2>
+          <p class="lede">Take home the ChatUSB drive and start a private conversation on a compatible Windows PC the day it arrives.</p>
+          <ul class="buy-includes">
+            <li>One-time purchase</li>
+            <li>Free shipping</li>
+            <li>No monthly fee</li>
+            <li>30-day returns</li>
+          </ul>
+        </div>
+        <div class="buy-card reveal">
+          <div class="buy-photo"><img src="images/SwordUsb.png" alt="Sword-shaped ChatUSB drive" width="312" height="406" loading="lazy"></div>
+          <div class="buy-card-meta"><span>ChatUSB portable drive</span><span>Windows · Local AI</span></div>
+          <div class="buy-price"><strong>$80</strong><span>USD · free shipping</span></div>
+          <a class="button button-dark" href="https://buy.stripe.com/bJe6oHfaF1SBdkT49p4ow0h">Buy securely with Stripe <span aria-hidden="true">→</span></a>
+          <small>Checkout is processed by Stripe. Shipping details are collected at checkout.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Good questions</p>
+          <h2>Before you<br><em>plug in.</em></h2>
+        </div>
+        <div class="faq-list reveal">
+          <details><summary>Does ChatUSB work without internet? <span aria-hidden="true">+</span></summary><p>The app is designed to run models locally. Internet is needed to download a model if it is not already on the drive. After setup, local chat can work offline.</p></details>
+          <details><summary>Will it run on any Windows computer? <span aria-hidden="true">+</span></summary><p>It is designed for Windows, but model performance depends on your computer's available RAM, GPU and storage. Choose a model that fits your hardware. As with any software, compatibility can vary by Windows version and device.</p></details>
+          <details><summary>Are chats saved or sent to you? <span aria-hidden="true">+</span></summary><p>Chats are held in memory during the session and are not automatically saved by the app. You can explicitly export a conversation. We do not receive your prompts or model responses.</p></details>
+          <details><summary>What happens if I need support or a return? <span aria-hidden="true">+</span></summary><p>Contact us using the support details provided with your order. We retain order and support information for up to 30 days to help with shipping issues and support, then delete it from our servers. Returns must be requested within 30 days of delivery; see the terms below.</p></details>
+          <details><summary>What if I want to try it before buying? <span aria-hidden="true">+</span></summary><p>You can download the application from the <a href="https://github.com/thedamian/ChatUSB.org/releases">GitHub releases page</a>. The USB drive is the easiest way to get started.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="download">
+      <div class="wrap download-inner reveal">
+        <div>
+          <p class="eyebrow">Prefer to set it up yourself?</p>
+          <h2>Download the app.</h2>
+          <p>For people who already know their way around local models and Windows setup.</p>
+        </div>
+        <a class="button button-ghost" href="https://github.com/thedamian/ChatUSB.org/releases">Go to GitHub releases <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- LEGAL -->
+    <section class="legal">
+      <div class="wrap legal-grid">
+        <article id="privacy-policy">
+          <p class="eyebrow">The fine print / 01</p>
+          <h2>Privacy policy</h2>
+          <p class="legal-updated">Last updated December 2, 2026</p>
+          <h3>Local conversations</h3>
+          <p>ChatUSB processes prompts and responses locally using the model you select. The application does not send your conversations to our servers, and chat sessions are held in memory unless you explicitly export them. Exported files are under your control. Model providers' licenses and behavior can differ; review the license for each model you use.</p>
+          <h3>Order and support information</h3>
+          <p>If you buy a drive, Stripe processes checkout and collects the payment and shipping details needed to complete your order. We receive the order information needed to fulfill the purchase and provide support. We retain customer information for up to 30 days, only for shipping issues and customer support, and delete it from our servers after that period. We do not use it to build advertising profiles or sell it.</p>
+          <h3>Payments and third parties</h3>
+          <p>Payment processing is provided by Stripe under its own privacy terms. Shipping carriers may receive the delivery details necessary to deliver your order. Their handling of information is governed by their own policies. Our website does not use analytics or advertising trackers.</p>
+          <h3>Your choices and contact</h3>
+          <p>For help with an order or a privacy request, reply to your order confirmation. We will use the information you provide to address that request. This policy may be updated if our practices change; the current version will be posted here.</p>
+        </article>
+        <article id="terms">
+          <p class="eyebrow">The fine print / 02</p>
+          <h2>Terms &amp; returns</h2>
+          <p class="legal-updated">Last updated December 2, 2026</p>
+          <h3>Product and use</h3>
+          <p>ChatUSB is a portable Windows application intended to run compatible AI models locally. Hardware requirements and performance vary by model and computer. AI output can be inaccurate, incomplete, or outdated. You are responsible for evaluating output before relying on it. ChatUSB is not medical, legal, tax, or financial advice. Do not use it as a substitute for a qualified professional or emergency services.</p>
+          <h3>Price, payment and shipping</h3>
+          <p>The ChatUSB portable drive is offered for $80 USD with free standard shipping, subject to availability. Stripe handles payment at checkout. Delivery estimates, where shown, are estimates and may change due to carrier or other circumstances.</p>
+          <h3>30-day return policy</h3>
+          <p>You may request a return within 30 days of delivery. Contact us by replying to your order confirmation with your order details and reason for return. We will provide return instructions. The item must be returned in reasonable condition; applicable law may provide additional rights. Refunds are issued to the original payment method after the return is received and reviewed. Because we delete order information from our servers after 30 days, please begin any return or support request within that period.</p>
+          <h3>Software and availability</h3>
+          <p>The application and model files may be subject to separate open-source or model licenses. Those licenses govern the applicable components. We may update or discontinue software or product availability. To the extent allowed by law, the product is provided without a guarantee that AI output will meet any particular need. Nothing here limits rights that cannot legally be limited.</p>
+          <h3>Contact</h3>
+          <p>For questions, support, shipping issues or a return, reply to your order confirmation. These terms are governed by the consumer protection laws applicable where you live, to the extent required by law.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7"/><path d="M9 12V7.5h10V12M7.5 12h13v5.5a4 4 0 0 1-4 4h-5a4 4 0 0 1-4-4z"/><path class="pins" d="M12 9.2v1.6M16 9.2v1.6"/></svg>
+        chatusb<span class="brand-dot">.</span>
+      </a>
+      <p class="footer-proof">This page practices what it sells: no trackers, no cookies, no fonts or scripts loaded from anyone else.</p>
+      <div class="footer-links"><a href="#privacy-policy">Privacy</a><a href="#terms">Terms</a><a href="https://github.com/thedamian/ChatUSB.org/releases">GitHub</a></div>
+      <small>© 2026 ChatUSB. Private by design. Yours by default.</small>
+    </div>
+  </footer>
+
+</body>
+</html>

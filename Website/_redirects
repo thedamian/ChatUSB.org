@@ -1,0 +1,10 @@
+# Cloudflare Pages redirects. https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Deployment files live beside the site; don't serve them.
+/wrangler.toml / 302
+/DEPLOY.md / 302
+
+# Handy short links
+/buy https://buy.stripe.com/bJe6oHfaF1SBdkT49p4ow0h 302
+/download https://github.com/thedamian/ChatUSB.org/releases 302
+/github https://github.com/thedamian/ChatUSB.org 302

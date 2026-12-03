@@ -1,0 +1,5 @@
+# Cloudflare Pages configuration. The site is plain static files with no build step.
+# Deploy from this folder with:  npx wrangler pages deploy
+name = "chatusb"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
